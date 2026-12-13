@@ -28,28 +28,28 @@ Cada skill cumple una etapa específica dentro de un flujo editorial pensado par
   <tr>
     <td align="center" width="180">
       <a href="skills/brand-voice">
-        <img src="assets/logos/brand-voice.png" width="88" alt="Brand Voice" /><br/>
+        <img src="assets/logos/brand-voice.jpeg" width="88" alt="Brand Voice" /><br/>
         <b>Brand Voice</b>
       </a><br/>
       <sub>Gratis en GitHub</sub>
     </td>
     <td align="center" width="180">
       <a href="skills/hook-architect">
-        <img src="assets/logos/hook-architect.png" width="88" alt="Hook Architect" /><br/>
+        <img src="assets/logos/hook-architect.jpeg" width="88" alt="Hook Architect" /><br/>
         <b>Hook Architect</b>
       </a><br/>
       <sub>Gratis en GitHub</sub>
     </td>
     <td align="center" width="180">
       <a href="URL_AGENSI_YOUTUBE_TO_POST">
-        <img src="assets/logos/youtube-to-post.png" width="88" alt="YouTube to Post" /><br/>
+        <img src="assets/logos/youtube-to-post.jpeg" width="88" alt="YouTube to Post" /><br/>
         <b>YouTube to Post</b>
       </a><br/>
       <sub>$9.99 en Agensi.io</sub>
     </td>
     <td align="center" width="180">
       <a href="URL_AGENSI_CODE_TO_POST">
-        <img src="assets/logos/code-to-post.png" width="88" alt="Code to Post" /><br/>
+        <img src="assets/logos/code-to-post.jpeg" width="88" alt="Code to Post" /><br/>
         <b>Code to Post</b>
       </a><br/>
       <sub>$9.99 en Agensi.io</sub>
@@ -62,21 +62,21 @@ Cada skill cumple una etapa específica dentro de un flujo editorial pensado par
   <tr>
     <td align="center" width="180">
       <a href="URL_AGENSI_VISUAL_CREATOR">
-        <img src="assets/logos/visual-creator.png" width="88" alt="Visual Creator" /><br/>
+        <img src="assets/logos/visual-creator.jpeg" width="88" alt="Visual Creator" /><br/>
         <b>Visual Creator</b>
       </a><br/>
       <sub>$12.99 en Agensi.io</sub>
     </td>
     <td align="center" width="180">
       <a href="URL_AGENSI_EDITOR_QA">
-        <img src="assets/logos/editor-qa.png" width="88" alt="Editor QA" /><br/>
+        <img src="assets/logos/editor-qa.jpeg" width="88" alt="Editor QA" /><br/>
         <b>Editor QA</b>
       </a><br/>
       <sub>$7.99 en Agensi.io</sub>
     </td>
     <td align="center" width="180">
       <a href="URL_AGENSI_POST_FORMATTER">
-        <img src="assets/logos/post-formatter.png" width="88" alt="Post Formatter" /><br/>
+        <img src="assets/logos/post-formatter.jpeg" width="88" alt="Post Formatter" /><br/>
         <b>Post Formatter</b>
       </a><br/>
       <sub>$5.99 en Agensi.io</sub>
