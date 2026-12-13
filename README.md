@@ -19,72 +19,15 @@
 
 ## El ecosistema completo (7 Skills Modulares)
 
-Cada skill cumple una etapa específica dentro de un flujo editorial pensado para **desarrolladores, docentes técnicos, ingenieros de datos y creadores educativos en español**.
+Cada skill cumple una etapa específica dentro de un flujo editorial pensado para **desarrolladores, docentes técnicos, ingenieros de datos y creadores educativos en español**:
 
-<div align="center">
-
-<!-- Fila 1: 4 skills -->
-<table>
-  <tr>
-    <td align="center" width="180">
-      <a href="skills/brand-voice">
-        <img src="assets/logos/brand-voice.jpeg" width="88" alt="Brand Voice" /><br/>
-        <b>Brand Voice</b>
-      </a><br/>
-      <sub>Gratis en GitHub</sub>
-    </td>
-    <td align="center" width="180">
-      <a href="skills/hook-architect">
-        <img src="assets/logos/hook-architect.jpeg" width="88" alt="Hook Architect" /><br/>
-        <b>Hook Architect</b>
-      </a><br/>
-      <sub>Gratis en GitHub</sub>
-    </td>
-    <td align="center" width="180">
-      <a href="URL_AGENSI_YOUTUBE_TO_POST">
-        <img src="assets/logos/youtube-to-post.jpeg" width="88" alt="YouTube to Post" /><br/>
-        <b>YouTube to Post</b>
-      </a><br/>
-      <sub>$9.99 en Agensi.io</sub>
-    </td>
-    <td align="center" width="180">
-      <a href="URL_AGENSI_CODE_TO_POST">
-        <img src="assets/logos/code-to-post.jpeg" width="88" alt="Code to Post" /><br/>
-        <b>Code to Post</b>
-      </a><br/>
-      <sub>$9.99 en Agensi.io</sub>
-    </td>
-  </tr>
-</table>
-
-<!-- Fila 2: 3 skills -->
-<table>
-  <tr>
-    <td align="center" width="180">
-      <a href="URL_AGENSI_VISUAL_CREATOR">
-        <img src="assets/logos/visual-creator.jpeg" width="88" alt="Visual Creator" /><br/>
-        <b>Visual Creator</b>
-      </a><br/>
-      <sub>$12.99 en Agensi.io</sub>
-    </td>
-    <td align="center" width="180">
-      <a href="URL_AGENSI_EDITOR_QA">
-        <img src="assets/logos/editor-qa.jpeg" width="88" alt="Editor QA" /><br/>
-        <b>Editor QA</b>
-      </a><br/>
-      <sub>$7.99 en Agensi.io</sub>
-    </td>
-    <td align="center" width="180">
-      <a href="URL_AGENSI_POST_FORMATTER">
-        <img src="assets/logos/post-formatter.jpeg" width="88" alt="Post Formatter" /><br/>
-        <b>Post Formatter</b>
-      </a><br/>
-      <sub>$5.99 en Agensi.io</sub>
-    </td>
-  </tr>
-</table>
-
-</div>
+* **[Brand Voice](skills/brand-voice)** *(Gratis en GitHub)* — Define tu tono editorial, vocabulario técnico, postura y estructura narrativa.
+* **[Hook Architect](skills/hook-architect)** *(Gratis en GitHub)* — Genera y evalúa ganchos iniciales optimizados antes del corte de *"ver más"*.
+* **[YouTube to Post](URL_AGENSI_YOUTUBE_TO_POST)** *($9.99 en Agensi.io)* — Convierte clases, tutoriales y charlas de YouTube en publicaciones técnicas estructuradas.
+* **[Code to Post](URL_AGENSI_CODE_TO_POST)** *($9.99 en Agensi.io)* — Transforma fragmentos de código y casos de estudio reales en lecciones aplicables.
+* **[Visual Creator](URL_AGENSI_VISUAL_CREATOR)** *($12.99 en Agensi.io)* — Diseña conceptos visuales y tarjetas técnicas coherentes para acompañar cada publicación.
+* **[Editor QA](URL_AGENSI_EDITOR_QA)** *($7.99 en Agensi.io)* — Audita rigor técnico, claridad y ritmo de lectura antes de publicar.
+* **[Post Formatter](URL_AGENSI_POST_FORMATTER)** *($5.99 en Agensi.io)* — Da formato limpio para LinkedIn (saltos de línea, jerarquía visual y control de longitud) con Python.
 
 ---
 
