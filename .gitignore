@@ -1,0 +1,38 @@
+# Scripts internos de generación y mantenimiento
+build_carousel.py
+scripts/build_carousel.py
+
+# Entorno y caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+.pytest_cache/
+
+# Credenciales y variables de entorno
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+token.json
+
+# Salidas locales y empaquetados para Agensi.io
+output/
+dist/
+build/
+*.zip
+
+# Archivos del sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
